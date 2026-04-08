@@ -30,9 +30,9 @@ const CategoryPieChart = ({ data }: CategoryPieChartProps) => {
               data={data}
               cx="50%"
               cy="50%"
-              innerRadius={55}
+              innerRadius={0}
               outerRadius={95}
-              paddingAngle={4}
+              paddingAngle={0}
               dataKey="value"
               label={({ name, percent }) => `${name} (${(percent * 100).toFixed(0)}%)`}
               labelLine={false}
